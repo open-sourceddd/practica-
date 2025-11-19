@@ -1,0 +1,6 @@
+@Backend_Practicando_HostAddress = http://localhost:5038
+
+GET {{Backend_Practicando_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
